@@ -1,0 +1,313 @@
+# Apps sorted by a large language model (Claude) on 31 December 2026, from general knowledge, for training only. The app never reads this file.
+# safe: only matters while someone is using it. careful: may be doing something people rely on while it looks idle.
+# kind | name | maker | file
+safe|Adobe Photoshop|Adobe|photoshop.exe
+safe|Adobe Illustrator|Adobe|illustrator.exe
+safe|Adobe InDesign|Adobe|indesign.exe
+safe|Adobe Lightroom Classic|Adobe|lightroom.exe
+safe|Adobe Acrobat Reader|Adobe|acrobat.exe
+safe|GIMP|The GIMP Team|gimp.exe
+safe|Krita|Krita Foundation|krita.exe
+safe|Inkscape|Inkscape project|inkscape.exe
+safe|Paint.NET image editor|dotPDN LLC|paintdotnet.exe
+safe|Affinity Photo editor|Serif Europe|photo.exe
+safe|Affinity Designer|Serif Europe|designer.exe
+safe|CorelDRAW graphics|Corel Corporation|coreldrw.exe
+safe|PaintShop Pro photo editor|Corel Corporation|paint shop pro.exe
+safe|Clip Studio Paint drawing|CELSYS|clipstudiopaint.exe
+safe|Pixelorama pixel art editor|Orama Interactive|pixelorama.exe
+safe|Aseprite pixel editor|Igara Studio|aseprite.exe
+safe|darktable photo workflow|darktable project|darktable.exe
+safe|RawTherapee photo editor|RawTherapee|rawtherapee.exe
+safe|XnView MP image viewer|XnSoft|xnviewmp.exe
+safe|IrfanView image viewer|Irfan Skiljan|i_view64.exe
+safe|FastStone Image Viewer|FastStone Soft|fsviewer.exe
+safe|ImageGlass photo viewer|Duong Dieu Phap|imageglass.exe
+safe|nomacs image viewer|nomacs|nomacs.exe
+safe|Autodesk AutoCAD drawing|Autodesk|acad.exe
+safe|Autodesk Fusion design|Autodesk|fusion360.exe
+safe|Autodesk Maya|Autodesk|maya.exe
+safe|Autodesk 3ds Max|Autodesk|3dsmax.exe
+safe|Autodesk Revit|Autodesk|revit.exe
+safe|SketchUp Pro 3D modeling|Trimble|sketchup.exe
+safe|FreeCAD|FreeCAD Team|freecad.exe
+safe|LibreCAD drawing|LibreCAD|librecad.exe
+safe|OpenSCAD 3D modeller|OpenSCAD developers|openscad.exe
+safe|Rhinoceros 3D|Robert McNeel & Associates|rhino.exe
+safe|SOLIDWORKS design|Dassault Systemes|sldworks.exe
+safe|MeshLab|Visual Computing Lab|meshlab.exe
+safe|ZBrush sculpting|Maxon|zbrush.exe
+safe|Cinema 4D|Maxon|cinema 4d.exe
+safe|Houdini 3D|SideFX|houdini.exe
+safe|KiCad circuit board design|KiCad Developers|kicad.exe
+safe|QGIS map viewer|QGIS.org|qgis-bin.exe
+safe|Google Earth Pro|Google|googleearth.exe
+safe|Microsoft Word|Microsoft Corporation|winword.exe
+safe|Microsoft Excel|Microsoft Corporation|excel.exe
+safe|Microsoft PowerPoint|Microsoft Corporation|powerpnt.exe
+safe|Microsoft Publisher|Microsoft Corporation|mspub.exe
+safe|Microsoft Visio drawing|Microsoft Corporation|visio.exe
+safe|Microsoft Project planner|Microsoft Corporation|winproj.exe
+safe|LibreOffice Writer|The Document Foundation|swriter.exe
+safe|LibreOffice Calc spreadsheet|The Document Foundation|scalc.exe
+safe|Apache OpenOffice|Apache Software Foundation|soffice.exe
+safe|WPS Office documents|Kingsoft|wps.exe
+safe|ONLYOFFICE Desktop Editors|Ascensio System|desktopeditors.exe
+safe|SoftMaker TextMaker word processor|SoftMaker Software|textmaker.exe
+safe|Scribus page layout|The Scribus Team|scribus.exe
+safe|Foxit PDF Editor|Foxit Software|foxitpdfeditor.exe
+safe|PDF-XChange Editor|Tracker Software|pdfxedit.exe
+safe|SumatraPDF viewer|Krzysztof Kowalczyk|sumatrapdf.exe
+safe|Nitro PDF Pro|Nitro Software|nitropdf.exe
+safe|Okular document viewer|KDE|okular.exe
+safe|calibre e-book library viewer|Kovid Goyal|calibre.exe
+safe|Kindle for PC books|Amazon|kindle.exe
+safe|Notepad++ text editor|Don HO|notepad++.exe
+safe|Sublime Text editor|Sublime HQ|sublime_text.exe
+safe|Typora markdown editor|Abner Lee|typora.exe
+safe|Mark Text markdown editor|Jocs|marktext.exe
+safe|Zettlr writing editor|Hendrik Erz|zettlr.exe
+safe|Scrivener writing|Literature & Latte|scrivener.exe
+safe|FocusWriter|Graeme Gott|focuswriter.exe
+safe|TeXstudio LaTeX editor|Benito van der Zander|texstudio.exe
+safe|LyX document editor|LyX Team|lyx.exe
+safe|Vim text editor|Vim Developers|gvim.exe
+safe|XMind mind map|XMind Ltd|xmind.exe
+safe|FreeMind mind mapping|FreeMind|freemind.exe
+safe|draw.io diagrams editor|JGraph|draw.io.exe
+safe|yEd Graph Editor|yWorks|yed.exe
+safe|Balsamiq Wireframes design|Balsamiq|balsamiq.exe
+safe|Figma design|Figma|figma.exe
+safe|Canva design|Canva|canva.exe
+safe|GeoGebra maths|International GeoGebra Institute|geogebra.exe
+safe|Audacity audio editor|Audacity Team|audacity.exe
+safe|MuseScore notation editor|MuseScore|musescore4.exe
+safe|Sibelius notation|Avid Technology|sibelius.exe
+safe|Finale notation|MakeMusic|finale.exe
+safe|Shotcut video editor|Meltytech|shotcut.exe
+safe|Kdenlive video editor|KDE|kdenlive.exe
+safe|OpenShot Video Editor|OpenShot Studios|openshot-qt.exe
+safe|VEGAS Pro video editor|MAGIX|vegas.exe
+safe|Movavi Video Editor|Movavi|videoeditor.exe
+safe|Filmora video editor|Wondershare|filmora.exe
+safe|LosslessCut video editor|Mikael Finstad|losslesscut.exe
+safe|Tiled map editor|Thorbjorn Lindeijer|tiled.exe
+safe|Epic Games Launcher|Epic Games|epicgameslauncher.exe
+safe|GOG Galaxy games launcher|GOG|galaxyclient.exe
+safe|itch games launcher|itch corp|itch.exe
+safe|EA app games launcher|Electronic Arts|eadesktop.exe
+safe|Ubisoft Connect games launcher|Ubisoft|upc.exe
+safe|Playnite game library launcher|Playnite|playnite.exe
+safe|Minecraft Launcher|Mojang|minecraftlauncher.exe
+safe|Prism Launcher|Prism Launcher Contributors|prismlauncher.exe
+safe|Solitaire card game|TreeCardGames|solitaire.exe
+safe|Stellarium planetarium viewer|Stellarium|stellarium.exe
+safe|Celestia space viewer|Celestia Project|celestia.exe
+safe|7-Zip File Manager archive viewer|Igor Pavlov|7zfm.exe
+safe|WinRAR archiver|Alexander Roshal|winrar.exe
+safe|PeaZip archiver|Giorgio Tani|peazip.exe
+safe|WinMerge file compare viewer|Thingamahoochie Software|winmergeu.exe
+safe|Beyond Compare file viewer|Scooter Software|bcompare.exe
+safe|Meld diff viewer|The Meld project|meld.exe
+safe|HxD Hex Editor|Mael Horz|hxd.exe
+safe|DB Browser viewer for SQLite|DB Browser for SQLite Team|db browser for sqlite.exe
+safe|Everything photo organizer|Adebis|acdsee.exe
+safe|digiKam photo organizer|KDE|digikam.exe
+safe|Picasa photo viewer|Google|picasa3.exe
+safe|WizTree disk space viewer|Antibody Software|wiztree64.exe
+safe|WinDirStat disk usage viewer|WinDirStat Team|windirstat.exe
+safe|SpaceSniffer disk viewer|Uderzo Software|spacesniffer.exe
+safe|Dia diagram editor|Dia developers|dia.exe
+safe|FontForge font editor|FontForge|fontforge.exe
+safe|Glyphs font viewer|High-Logic|fontcreator.exe
+safe|Greenshot image editor|Greenshot|greenshoteditor.exe
+safe|PhotoFiltre image editor|Antonio Da Cruz|photofiltre.exe
+safe|Luminar photo editor|Skylum|luminar.exe
+safe|Capture One photo editor|Capture One|captureone.exe
+safe|DxO PhotoLab photo editor|DxO Labs|dxo.photolab.exe
+safe|Topaz Photo editor|Topaz Labs|topaz photo.exe
+safe|Family Tree Maker genealogy|Software MacKiev|ftm.exe
+safe|Gramps genealogy|Gramps project|gramps.exe
+safe|Sweet Home 3D design|eTeks|sweethome3d.exe
+safe|Cricut Design Space|Cricut|cricut design space.exe
+safe|Silhouette Studio design|Silhouette America|silhouette studio.exe
+safe|LEGO Digital Designer|LEGO|ldd.exe
+safe|Scratch coding for children|Scratch Foundation|scratch 3.exe
+safe|Thonny Python editor|Aivar Annamaa|thonny.exe
+safe|Mendeley Reference Manager|Elsevier|mendeley reference manager.exe
+safe|JabRef reference manager|JabRef|jabref.exe
+safe|Zotero reference library|Corporation for Digital Scholarship|zotero.exe
+safe|Anki flashcards|Ankitects|anki.exe
+safe|GnuCash accounting|GnuCash Development Team|gnucash.exe
+safe|HomeBank accounting|Maxime Doyen|homebank.exe
+safe|Quicken personal finance|Quicken|qw.exe
+safe|TurboTax tax return|Intuit|turbotax.exe
+careful|Microsoft Defender Antivirus|Microsoft Corporation|msmpeng.exe
+careful|Malwarebytes security|Malwarebytes|mbam.exe
+careful|Avast Free Antivirus|Avast Software|avastui.exe
+careful|AVG AntiVirus|AVG Technologies|avgui.exe
+careful|Bitdefender security agent|Bitdefender|bdagent.exe
+careful|Kaspersky security|AO Kaspersky Lab|avpui.exe
+careful|Norton Security|Gen Digital|nortonui.exe
+careful|McAfee protection|McAfee|mcuicnt.exe
+careful|ESET Internet Security|ESET|egui.exe
+careful|Sophos Endpoint protection|Sophos|sophos ui.exe
+careful|GlassWire firewall monitor|GlassWire|glasswire.exe
+careful|ZoneAlarm firewall|Check Point Software|zatray.exe
+careful|TinyWall firewall|Karoly Pados|tinywall.exe
+careful|KeePass password safe|Dominik Reichl|keepass.exe
+careful|1Password|AgileBits|1password.exe
+careful|Bitwarden password vault|Bitwarden|bitwarden.exe
+careful|LastPass vault|LastPass|lastpass.exe
+careful|Dashlane password|Dashlane|dashlane.exe
+careful|Authy Desktop codes|Twilio|authy desktop.exe
+careful|VeraCrypt disk encryption|IDRIX|veracrypt.exe
+careful|Cryptomator encrypted vault|Skymatic|cryptomator.exe
+careful|NordVPN|Nord Security|nordvpn.exe
+careful|ExpressVPN|ExpressVPN|expressvpn.exe
+careful|Proton VPN|Proton AG|protonvpn.exe
+careful|Mullvad VPN|Mullvad VPN AB|mullvad vpn.exe
+careful|OpenVPN client|OpenVPN|openvpn-gui.exe
+careful|WireGuard tunnel|WireGuard LLC|wireguard.exe
+careful|Tailscale network|Tailscale|tailscale-ipn.exe
+careful|Cisco AnyConnect secure client|Cisco Systems|vpnui.exe
+careful|Dropbox|Dropbox|dropbox.exe
+careful|Google Drive|Google|googledrivefs.exe
+careful|Microsoft OneDrive|Microsoft Corporation|onedrive.exe
+careful|iCloud Drive|Apple|iclouddrive.exe
+careful|Box Drive|Box|box.exe
+careful|MEGAsync|Mega Limited|megasync.exe
+careful|Nextcloud sync client|Nextcloud GmbH|nextcloud.exe
+careful|Syncthing tray|Syncthing Foundation|synctrayzor.exe
+careful|Resilio Sync|Resilio|resilio sync.exe
+careful|FreeFileSync RealTimeSync|FreeFileSync|realtimesync.exe
+careful|Backblaze backup|Backblaze|bzbui.exe
+careful|Acronis True Image backup|Acronis|trueimage.exe
+careful|Macrium Reflect backup|Paramount Software|reflectui.exe
+careful|Veeam Agent backup|Veeam Software|veeam.endpoint.tray.exe
+careful|Duplicati backup|Duplicati Team|duplicati.gui.trayicon.exe
+careful|EaseUS Todo Backup|EaseUS|todobackup.exe
+careful|AOMEI Backupper|AOMEI|backupper.exe
+careful|Slack|Slack Technologies|slack.exe
+careful|Discord|Discord|discord.exe
+careful|Microsoft Teams|Microsoft Corporation|ms-teams.exe
+careful|Zoom Meetings|Zoom Video Communications|zoom.exe
+careful|Skype|Skype|skype.exe
+careful|Cisco Webex meetings|Cisco Systems|webex.exe
+careful|WhatsApp|WhatsApp|whatsapp.exe
+careful|Telegram Desktop messenger|Telegram FZ-LLC|telegram.exe
+careful|Signal messenger|Signal Messenger|signal.exe
+careful|Element Matrix chat|Element|element.exe
+careful|Viber messenger|Viber Media|viber.exe
+careful|LINE messenger|LINE Corporation|line.exe
+careful|WeChat|Tencent|wechat.exe
+careful|Mattermost chat|Mattermost|mattermost.exe
+careful|TeamSpeak voice chat|TeamSpeak Systems|ts3client_win64.exe
+careful|Mumble voice chat|Mumble|mumble.exe
+careful|RingCentral phone calls|RingCentral|ringcentral.exe
+careful|3CX softphone|3CX|3cx.exe
+careful|Microsoft Outlook mail|Microsoft Corporation|outlook.exe
+careful|Mozilla Thunderbird mail|Mozilla Corporation|thunderbird.exe
+careful|eM Client mail|eM Client|mailclient.exe
+careful|Mailbird email|Mailbird|mailbird.exe
+careful|Proton Mail|Proton AG|proton mail.exe
+careful|Rainlendar calendar reminders|Rainy|rainlendar2.exe
+careful|Todoist reminders|Doist|todoist.exe
+careful|TickTick reminders|Appest|ticktick.exe
+careful|Free Alarm Clock|Comfort Software Group|freealarmclock.exe
+careful|Hourglass timer|Chris Dziemborowicz|hourglass.exe
+careful|TeamViewer remote control|TeamViewer|teamviewer.exe
+careful|AnyDesk remote desktop|AnyDesk Software|anydesk.exe
+careful|Parsec remote|Parsec Cloud|parsecd.exe
+careful|RustDesk remote desktop|RustDesk|rustdesk.exe
+careful|Splashtop remote|Splashtop|splashtop.exe
+careful|VNC Server remote|RealVNC|vncserver.exe
+careful|Chrome Remote Desktop host|Google|remoting_host.exe
+careful|Sunshine streaming host|LizardByte|sunshine.exe
+careful|NVDA screen reader|NV Access|nvda.exe
+careful|JAWS screen reader|Freedom Scientific|jfw.exe
+careful|ZoomText magnifier|Freedom Scientific|zoomtext.exe
+careful|Dragon speech recognition|Nuance Communications|natspeak.exe
+careful|Tobii eye tracking|Tobii AB|tobii.eyex.exe
+careful|Voice Access control|Talon|talon.exe
+careful|AutoHotkey keyboard control|AutoHotkey Foundation|autohotkey64.exe
+careful|Dexcom CLARITY glucose uploader|Dexcom|dexcom uploader.exe
+careful|LibreView glucose device|Abbott Diabetes Care|libreview.exe
+careful|CareLink insulin pump uploader|Medtronic|carelink uploader.exe
+careful|Tidepool diabetes uploader|Tidepool|tidepool uploader.exe
+careful|OSCAR sleep therapy|The OSCAR Team|oscar.exe
+careful|Patient monitoring station|Philips|patientmonitor.exe
+careful|Epic Hyperspace hospital|Epic Systems|hyperspace.exe
+careful|Hearing aid fitting|Oticon|genie2.exe
+careful|Spotify music|Spotify AB|spotify.exe
+careful|iTunes music|Apple|itunes.exe
+careful|VLC media player|VideoLAN|vlc.exe
+careful|foobar2000 music player|Peter Pawlowski|foobar2000.exe
+careful|MusicBee music player|Steven Mayall|musicbee.exe
+careful|Winamp music player|Winamp SA|winamp.exe
+careful|MPC-HC media player|MPC-HC Team|mpc-hc64.exe
+careful|TIDAL music|TIDAL Music AS|tidal.exe
+careful|Plex Media Server|Plex|plex media server.exe
+careful|Jellyfin media server|Jellyfin|jellyfin.exe
+careful|Kodi media center|XBMC Foundation|kodi.exe
+careful|OBS Studio recording streaming|OBS Project|obs64.exe
+careful|Streamlabs streaming|Streamlabs|streamlabs obs.exe
+careful|XSplit Broadcaster|SplitmediaLabs|xsplit.core.exe
+careful|Bandicam screen recorder|Bandicam Company|bdcam.exe
+careful|Camtasia recorder|TechSmith|camtasiarecorder.exe
+careful|iSpy camera surveillance|iSpyConnect|ispy.exe
+careful|Blue Iris camera security|Perspective Software|blueiris.exe
+careful|qBittorrent transfers|The qBittorrent project|qbittorrent.exe
+careful|Transmission transfers|Transmission Project|transmission-qt.exe
+careful|JDownloader downloads|AppWork GmbH|jdownloader2.exe
+careful|Internet Download Manager|Tonec|idman.exe
+careful|FileZilla file transfer|Tim Kosse|filezilla.exe
+careful|WinSCP file transfer|Martin Prikryl|winscp.exe
+careful|Docker Desktop engine|Docker|docker desktop.exe
+careful|VirtualBox virtual machine|Oracle|virtualboxvm.exe
+careful|VMware Workstation virtual machine|Broadcom|vmware.exe
+careful|PostgreSQL Server|PostgreSQL Global Development Group|postgres.exe
+careful|MySQL Server|Oracle|mysqld.exe
+careful|XAMPP Control Panel server|Apache Friends|xampp-control.exe
+careful|Ollama local model server|Ollama|ollama app.exe
+careful|Home Assistant agent|LAB02 Research|hass.agent.exe
+careful|Logitech G HUB mouse driver|Logitech|lghub.exe
+careful|Logi Options+ driver|Logitech|logioptionsplus.exe
+careful|Razer Synapse driver|Razer|razer synapse 3.exe
+careful|Corsair iCUE fan control|Corsair|icue.exe
+careful|SteelSeries GG driver|SteelSeries|steelseriesgg.exe
+careful|NZXT CAM fan monitor|NZXT|nzxt cam.exe
+careful|MSI Afterburner hardware monitor|MSI|msiafterburner.exe
+careful|HWiNFO sensor monitor|REALiX|hwinfo64.exe
+careful|Core Temp temperature monitor|Alcpu|core temp.exe
+careful|FanControl|Remi Mercier|fancontrol.exe
+careful|Throttlestop processor control|TechPowerUp|throttlestop.exe
+careful|Armoury Crate control|ASUSTeK|armourycrate.exe
+careful|Voicemeeter audio mixer driver|VB-Audio Software|voicemeeter.exe
+careful|Equalizer APO audio|Equalizer APO|editor.exe
+careful|NVIDIA Broadcast microphone|NVIDIA|nvidia broadcast.exe
+careful|Wacom tablet driver|Wacom|wacom_tablet.exe
+careful|HP Smart printer|HP|hp.smart.exe
+careful|Epson printer monitor|Seiko Epson|e_yatiaie.exe
+careful|Google Play Games service|Google|service.exe
+careful|f.lux screen colour control|Flux Software|flux.exe
+careful|DisplayFusion monitor control|Binary Fortress|displayfusion.exe
+careful|UPS battery shutdown monitor|APC|powerchute.exe
+careful|CyberPower PowerPanel battery|Cyber Power Systems|ppuser.exe
+careful|MetaTrader trading terminal|MetaQuotes|terminal64.exe
+careful|thinkorswim trading|Charles Schwab|thinkorswim.exe
+careful|Interactive Brokers trading|Interactive Brokers|tws.exe
+careful|Ledger Live wallet|Ledger|ledger live.exe
+careful|Bitcoin Core node|Bitcoin|bitcoin-qt.exe
+careful|Exodus wallet|Exodus Movement|exodus.exe
+careful|Point of sale terminal|Square|pos.exe
+careful|Prey anti theft tracking|Prey|prey.exe
+careful|Find my laptop tracking|Absolute Software|rpcnet.exe
+careful|Folding@home client|foldingathome.org|fahclient.exe
+careful|BOINC Manager client|Space Sciences Laboratory|boincmgr.exe
+careful|UiPath automation robot|UiPath|uirobot.exe
+careful|Power Automate Desktop agent|Microsoft Corporation|pad.console.host.exe
+careful|Task scheduler automation|Z-Cron|z-cron.exe
+careful|OctoPrint 3D printer control|OctoPrint|octoprint.exe
+careful|Mach4 CNC machine control|Newfangled Solutions|mach4gui.exe
+careful|Weather alert station|Davis Instruments|weatherlink.exe
